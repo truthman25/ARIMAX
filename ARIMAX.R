@@ -4,7 +4,7 @@ library(forecast)
 
 
 #### Read dataset
-setwd("C:/Users/HABEEB/Desktop/ARIMAX")
+setwd("https://github.com/truthman25/ARIMAX.git")
 dataAn = read.csv("AnwarUpdatedData.csv")
 dataAn
 
@@ -60,5 +60,6 @@ accuracy(model2)
 accuracy(model3)
 accuracy(model4)
 
-write.csv(forecast2,"C:/Users/HABEEB/Desktop/ARIMAX/forecast.csv")
+write.csv(forecast2,"https://github.com/truthman25/ARIMAX.git/forecast.csv")
+
 
